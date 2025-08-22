@@ -1,0 +1,66 @@
+<html>
+
+    <head> 
+          <title>Reservación de Cita Médica</title>
+    </head>
+
+    <body Bgcolor = "#e6f7ff" text="#333333">
+          <h1 align="center"><font color="#004080">Clinicas Salud y Vida</font></h1>
+          <p align="center"><img src="https://aditelgt.com/wp-content/uploads/2022/12/20221214_105608.jpg" alt="Hospital" width="200"></p>
+          
+           <h2>Formulario de Reservación</h2>
+           <form>
+                  <label>Nombre: </label><br>
+                  <input type="text" name="nombre" size="35" placeholder="Ingrese su nombre completo" required><br><br>
+
+                  <label>Dirección: </label><br>
+                  <input type="text" name="direccion" size="35" placeholder="Ingrese su dirección" required><br><br>
+
+                  <label>Teléfono: </label><br>
+                  <input type="tel" name="telefono" size="35" placeholder="Ejemplo: 5555-1234" required><br><br>
+
+                  <label>Correo electrónico: </label><br>
+                  <input type="email" name="correo" size="35" placeholder="Ejemplo: correo@dominio.com" required><br><br>
+
+
+                 <label>Tipo de Consulta: </label><br>
+                 <select name="consulta" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="rutina">Consulta de rutina</option>
+                        <option value="emergencias">Emergencias</option>
+                        <option value="examenes">Exámenes médicos</option>
+                        <option value="terapias">Terapias</option>
+                        <option value="ultrasonido">Ultrasonido</option>
+                </select><br><br>
+                <input type="submit" value="Enviar Reservación">
+            </form>
+
+               <h2>Horario de Atención</h2>
+               <table border="1" cellpadding="8" cellspacing="0">
+               <tr>
+                  <th>Día</th>
+                  <th>Horario</th>
+              </tr>
+              <tr>
+                  <td>Lunes - Viernes</td>
+                  <td>08:00 AM - 06:00 PM</td>
+              </tr>
+              <tr>
+                 <td>Sábado</td>
+                 <td>08:00 AM - 12:00 PM</td>
+              </tr>
+              <tr>
+                 <td>Domingo</td>
+                 <td>Cerrado</td>
+             </tr>
+             </table>
+
+            <h2>Teléfonos de Emergencia</h2>
+            <ul>
+            <li>Ambulancia: 1233-7985</li>
+            <li>Urgencias: 9845-4859</li>
+            <li>Atención al cliente: 5452-5698</li>
+            </ul>
+
+    </body> 
+</html>
